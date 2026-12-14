@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VERATTI INVESTIMENTOS S/A | CNPJ Ativo 48.908.736/0001-99</title>
+  <meta name="description" content="VERATTI INVESTIMENTOS S/A (VERATTI INVESTIMENTOS) — CNPJ 48.908.736/0001-99 (Situação Ativa). Avenida José Ferreira da Costa, 1570, Sala 01, Jardim São Domingos — Costa Rica/MS · CEP 79550-000. Holdings de instituições não-financeiras desde 16/12/2022." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-page: #f4f6f9;
+      --bg-card: #ffffff;
+      --bg-accent-soft: #e6ebf2;
+      --text-primary: #111827;
+      --text-secondary: #4b5563;
+      --brand-primary: #163a5f;
+      --brand-primary-hover: #0e2742;
+      --badge-green-bg: #dcfce7;
+      --badge-green-text: #15803d;
+      --border-color: #d7e0eb;
+      --radius-lg: 16px;
+      --radius-md: 10px;
+      --max-width: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, .serif {
+      font-family: 'Fraunces', Georgia, serif;
+      line-height: 1.15;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* BARRA SUPERIOR DE VERIFICAÇÃO CADASTRAL */
+    .trust-bar {
+      background-color: var(--text-primary);
+      color: #f8fafc;
+      font-size: 0.8rem;
+      padding: 9px 20px;
+      text-align: center;
+      letter-spacing: 0.02em;
+    }
+
+    .trust-bar .active-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(22, 163, 74, 0.24);
+      color: #86efac;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      margin-left: 6px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(244, 246, 249, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 16px;
+    }
+
+    .brand-logo {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .brand-logo small {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--brand-primary);
+    }
+
+    /* HERO */
+    .hero {
+      padding: 52px 0 60px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--badge-green-text);
+      background: var(--badge-green-bg);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4vw, 3.1rem);
+      font-weight: 700;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--brand-primary);
+      font-weight: 600;
+    }
+
+    .hero-subtitle {
+      font-size: 1.04rem;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+
+    .hero-legal-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--brand-primary);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      margin-bottom: 26px;
+      font-size: 0.9rem;
+    }
+
+    .hero-legal-box strong {
+      display: block;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .hero-legal-box span {
+      display: block;
+      color: var(--text-secondary);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: var(--radius-md);
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--brand-primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--brand-primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-color);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-accent-soft);
+    }
+
+    .hero-media {
+      position: relative;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border-color);
+      display: block;
+    }
+
+    .cnpj-floating-badge {
+      position: absolute;
+      bottom: -16px;
+      left: 18px;
+      right: 18px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      box-shadow: 0 10px 25px rgba(17, 24, 39, 0.08);
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background-color: #16a34a;
+      display: inline-block;
+      margin-right: 6px;
+    }
+
+    /* SEÇÕES */
+    .section {
+      padding: 60px 0;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .section-header {
+      margin-bottom: 32px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .pillar-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+    }
+
+    .pillar-num {
+      display: inline-block;
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+      margin-bottom: 10px;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .pillar-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    /* HISTÓRIA */
+    .story-box {
+      background: var(--bg-accent-soft);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .story-year {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 3.2rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+      line-height: 1;
+    }
+
+    .story-year small {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-secondary);
+      margin-top: 6px;
+    }
+
+    .story-content h2 {
+      font-size: 1.7rem;
+      margin-bottom: 12px;
+    }
+
+    .story-content p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    /* FICHA CADASTRAL COMPLETA */
+    .registry-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .registry-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .registry-item {
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border-color);
+      border-right: 1px solid var(--border-color);
+    }
+
+    .registry-item:nth-child(2n) {
+      border-right: none;
+    }
+
+    .registry-item.full-row {
+      grid-column: 1 / -1;
+      border-right: none;
+    }
+
+    .registry-item.last-row {
+      border-bottom: none;
+    }
+
+    .registry-label {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+
+    .registry-value {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--badge-green-bg);
+      color: var(--badge-green-text);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    /* RODAPÉ */
+    footer {
+      background: var(--text-primary);
+      color: #f4f6f9;
+      padding: 52px 0 30px;
+      margin-top: 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 40px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .footer-cta h2 {
+      font-size: 1.85rem;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .footer-cta p {
+      color: #cbd5e1;
+      font-size: 0.96rem;
+      max-width: 440px;
+    }
+
+    .footer-contact {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.94rem;
+    }
+
+    .footer-contact strong {
+      color: #ffffff;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .footer-phone {
+      display: inline-block;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #93c5fd;
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      font-size: 0.82rem;
+      color: #94a3b8;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .story-box {
+        grid-template-columns: 1fr;
+      }
+      .pillars-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .nav-links {
+        display: none;
+      }
+      .pillars-grid,
+      .registry-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .registry-item {
+        border-right: none;
+      }
+      .hero-media img {
+        height: 270px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR COM RAZÃO SOCIAL, ENDEREÇO E CNPJ ATIVO -->
+  <div class="trust-bar">
+    <strong>VERATTI INVESTIMENTOS S/A</strong> (VERATTI INVESTIMENTOS) · CNPJ 48.908.736/0001-99 · Costa Rica/MS
+    <span class="active-tag">● CNPJ ATIVO</span>
+  </div>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand-logo">
+        VERATTI INVESTIMENTOS S/A
+        <small>Avenida José Ferreira da Costa, 1570, Sala 01 · Jardim São Domingos · Costa Rica/MS · CEP 79550-000</small>
+      </a>
+      <nav class="nav-links">
+        <a href="#servicos">Atuação</a>
+        <a href="#historia">Estrutura</a>
+        <a href="#cadastro">Dados Cadastrais</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">● CNPJ Ativo · 48.908.736/0001-99 · Jardim São Domingos, Costa Rica/MS</span>
+          <h1>Participações societárias e <em>gestão patrimonial.</em></h1>
+          <p class="hero-subtitle">Fundada em 16/12/2022 na Avenida José Ferreira da Costa, 1570, Sala 01, em Costa Rica/MS, atuando como holding de instituições não-financeiras e sociedade de participações.</p>
+
+          <!-- BLOCO DESTACADO DE RAZÃO SOCIAL, ENDEREÇO E CNPJ ATIVO -->
+          <div class="hero-legal-box">
+            <strong>Razão Social: VERATTI INVESTIMENTOS S/A (Nome Fantasia: VERATTI INVESTIMENTOS)</strong>
+            <span><strong>Endereço:</strong> Avenida José Ferreira da Costa, 1570, Sala 01, Jardim São Domingos — Costa Rica/MS · CEP 79550-000</span>
+            <span><strong>Situação Cadastral:</strong> CNPJ Ativo (48.908.736/0001-99) · Matriz · Sociedade Anônima Fechada</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="tel:+556732470000" class="btn btn-primary">
+              (67) 3247-0000
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Avenida+Jose+Ferreira+da+Costa,+1570+-+Jardim+Sao+Domingos,+Costa+Rica+-+MS,+79550-000" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Ver endereço no mapa
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80" alt="Arquitetura corporativa e gestão de investimentos empresariais" />
+          <div class="cnpj-floating-badge">
+            <span><span class="status-dot"></span>CNPJ Ativo · 48.908.736/0001-99</span>
+            <span>Costa Rica/MS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PILARES DE ATUAÇÃO -->
+    <section id="servicos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Atividades econômicas registradas</h2>
+          <p>Atuação conforme CNAEs principal e secundário cadastrados na Receita Federal.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>Holdings Não-Financeiras</h3>
+            <p>Atividade principal de holdings de instituições não-financeiras (CNAE 64.62-0/00).</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Sociedades de Participação</h3>
+            <p>Atuação complementar em outras sociedades de participação, exceto holdings (CNAE secundário 64.63-8/00).</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Sociedade Anônima Fechada</h3>
+            <p>Estrutura societária constituída sob natureza jurídica 205-4 (Sociedade Anônima Fechada).</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">04</span>
+            <h3>Sede Matriz em Costa Rica/MS</h3>
+            <p>Operação sediada na Avenida José Ferreira da Costa, 1570, Sala 01, Jardim São Domingos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HISTÓRIA -->
+    <section id="historia" class="section">
+      <div class="container">
+        <div class="story-box">
+          <div class="story-year">
+            2022
+            <small>Fundação</small>
+          </div>
+          <div class="story-content">
+            <h2>Governança e participações societárias em Costa Rica/MS.</h2>
+            <p>
+              Fundada em <strong>16/12/2022</strong> no endereço Avenida José Ferreira da Costa, 1570, Sala 01, Jardim São Domingos — Costa Rica/MS (CEP 79550-000), a <strong>VERATTI INVESTIMENTOS S/A</strong> (nome fantasia <strong>VERATTI INVESTIMENTOS</strong>, CNPJ <strong>48.908.736/0001-99</strong>) atua como unidade matriz sob natureza jurídica de Sociedade Anônima Fechada, mantendo situação cadastral ativa na Receita Federal.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CADASTRO COMPLETO DA EMPRESA -->
+    <section id="cadastro" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Cadastro completo da empresa</h2>
+          <p>Informações públicas oficiais conforme base da Receita Federal.</p>
+        </div>
+
+        <div class="registry-card">
+          <div class="registry-grid">
+            <div class="registry-item">
+              <span class="registry-label">Razão social</span>
+              <span class="registry-value">VERATTI INVESTIMENTOS S/A</span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">Nome fantasia</span>
+              <span class="registry-value">VERATTI INVESTIMENTOS</span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">CNPJ</span>
+              <span class="registry-value">48.908.736/0001-99 (48908736000199)</span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">Situação cadastral</span>
+              <span class="registry-value">
+                <span class="status-pill">● CNPJ ATIVO · fundada em 16/12/2022</span>
+              </span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">Data de fundação</span>
+              <span class="registry-value">16/12/2022 (4 anos de atividade)</span>
+            </div>
+
+            <div class="registry-item">
+              <span class="registry-label">Telefone de contato</span>
+              <span class="registry-value"><a href="tel:+556732470000">(67) 3247-0000</a> · Matriz · Costa Rica/MS</span>
+            </div>
+
+            <div class="registry-item full-row">
+              <span class="registry-label">Natureza jurídica e Tipo</span>
+              <span class="registry-value">205-4 · Sociedade Anônima Fechada · Matriz</span>
+            </div>
+
+            <div class="registry-item full-row">
+              <span class="registry-label">Atividade econômica principal (CNAE)</span>
+              <span class="registry-value">64.62-0/00 · Holdings de instituições não-financeiras</span>
+            </div>
+
+            <div class="registry-item full-row">
+              <span class="registry-label">Atividade econômica secundária (CNAE)</span>
+              <span class="registry-value">64.63-8/00 · Outras sociedades de participação, exceto holdings</span>
+            </div>
+
+            <div class="registry-item full-row last-row">
+              <span class="registry-label">Endereço completo</span>
+              <span class="registry-value">Avenida José Ferreira da Costa, 1570, Sala 01, Jardim São Domingos — Costa Rica/MS · CEP 79550-000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-cta">
+          <h2>VERATTI INVESTIMENTOS S/A</h2>
+          <p>Nome Fantasia: VERATTI INVESTIMENTOS · Empresa com CNPJ ativo (48.908.736/0001-99) sediada no Jardim São Domingos, Costa Rica/MS.</p>
+        </div>
+
+        <div class="footer-contact">
+          <div>
+            <strong>Endereço Completo</strong>
+            Avenida José Ferreira da Costa, 1570, Sala 01<br />
+            Jardim São Domingos — Costa Rica/MS · CEP 79550-000
+          </div>
+
+          <div>
+            <strong>Situação e Contato</strong>
+            CNPJ Ativo · 48.908.736/0001-99<br />
+            <a href="tel:+556732470000" class="footer-phone">(67) 3247-0000</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 VERATTI INVESTIMENTOS S/A (VERATTI INVESTIMENTOS) · CNPJ 48.908.736/0001-99 · CNPJ ATIVO</span>
+        <span>Avenida José Ferreira da Costa, 1570, Sala 01 — Jardim São Domingos, Costa Rica/MS · CEP 79550-000</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
